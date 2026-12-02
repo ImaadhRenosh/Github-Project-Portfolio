@@ -59,8 +59,9 @@ Here’s a list of tools and technologies I work with:
 ## 🌟 <u>Key Projects</u>
 
 ### <u>Primary Projects</u>
-
-
+- **[IBM-certified Capstone Project: Connoisseur Companion – Multimodal RAG & Multi-Agent Restaurant Recommender](https://github.com/ImaadhRenosh/IBM-certified-Multimodal-RAG-and-Multi-Agent-Restaurant-Recommender-Capstone-Project):**  
+  Built an end-to-end restaurant and recipe recommender: LLM pipelines (IBM Granite, Llama 4 vision) that turn 210 unstructured descriptions and 109 food images into validated JSON, and a multimodal RAG layer (MiniLM + CLIP, Chroma) with metadata filtering and weighted text-image fusion.  
+  Orchestrated six specialised agents in a four-phase workflow (three analysis agents run in parallel) behind a Gradio chatbot, and exposed the data through an MCP server, client and ReAct-based host. The README documents the limitations I found in my own outputs and the next steps for each.
 - **[LinkedIn Icebreaker Bot : IBM watsonx + LlamaIndex](https://github.com/ImaadhRenosh/IBM-AI-Icebreaker-Bot-with-LlamaIndex-IBM-Granite):**  
   AI bot that generates personalized LinkedIn conversation starters, using IBM watsonx, LlamaIndex, RAG and LLMs for context-aware networking icebreakers.  
   Features both CLI and Gradio app, requiring no API key, with a full workflow covering data extraction, embedding, retrieval, and generation for tailored conversations.
