@@ -59,10 +59,10 @@ Here’s a list of tools and technologies I work with:
 ## 🌟 <u>Key Projects</u>
 
 ### <u>Primary Projects</u>
-- **[University Project: ShopSphere Customer Analytics – Churn Prediction, Lifetime Value Regression & Customer Segmentation](https://github.com/ImaadhRenosh/ShopSphere-Customer-Analytics-Churn-LTV-Segmentation):**  
+- **[University Project: ShopSphere Customer Analytics : Churn Prediction, Lifetime Value Regression & Customer Segmentation](https://github.com/ImaadhRenosh/ShopSphere-Customer-Analytics-Churn-LTV-Segmentation):**  
   Built a CRISP-DM machine learning pipeline on 50,000 e-commerce customers: preprocessing, with a check that missing values were unrelated to churn before using median imputation, then 12 tuned models across classification, regression and clustering. Random Forest reached F1 0.759 / ROC-AUC 0.908 for churn and R² 0.931 for Lifetime Value, and K-Means produced three behavioural customer segments.  
   The README documents what the scores hide: the churn model still misses a third of churners, the LTV score is inflated because LTV is roughly purchases × order value, and the clusters are weak (Silhouette 0.17).
-- **[IBM-certified Capstone Project: Connoisseur Companion – Multimodal RAG & Multi-Agent Restaurant Recommender](https://github.com/ImaadhRenosh/Connoisseur-Companion-Multimodal-RAG-and-Multi-Agent-Restaurant-Recommender):**  
+- **[IBM-certified Capstone Project: Connoisseur Companion : Multimodal RAG & Multi-Agent Restaurant Recommender](https://github.com/ImaadhRenosh/Connoisseur-Companion-Multimodal-RAG-and-Multi-Agent-Restaurant-Recommender):**  
   Built an end-to-end restaurant and recipe recommender: LLM pipelines (IBM Granite, Llama 4 vision) that turn 210 unstructured descriptions and 109 food images into validated JSON, and a multimodal RAG layer (MiniLM + CLIP, Chroma) with metadata filtering and weighted text-image fusion.  
   Orchestrated six specialised agents in a four-phase workflow (three analysis agents run in parallel) behind a Gradio chatbot, and exposed the data through an MCP server, client and ReAct-based host. The README documents the limitations I found in my own outputs and the next steps for each.
 - **[LinkedIn Icebreaker Bot : IBM watsonx + LlamaIndex](https://github.com/ImaadhRenosh/IBM-AI-Icebreaker-Bot-with-LlamaIndex-IBM-Granite):**  
